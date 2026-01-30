@@ -24,3 +24,13 @@ pids
 # Temporary files
 tmp/
 temp/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Obsidian Bridge config (contains local vault path)
+vault_config.json
